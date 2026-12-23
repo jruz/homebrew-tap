@@ -2,12 +2,17 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-26.11";
     flake-utils.url = "github:numtide/flake-utils";
+    homebrew = {
+      url = "github:Homebrew/brew/7.0.22";
+      flake = false;
+    };
   };
 
   outputs =
     {
       nixpkgs,
       flake-utils,
+      homebrew,
       ...
     }:
     flake-utils.lib.eachDefaultSystem (
@@ -18,6 +23,7 @@
       {
         devShells.default = pkgs.mkShell {
           meta.license = pkgs.lib.licenses.eupl12;
+          BREW_SOURCE = homebrew;
           packages = with pkgs; [
             deadnix
             fd

@@ -1,7 +1,13 @@
+require:
+  - ./rubocop/homebrew.rb
+
 AllCops:
   NewCops: enable
   SuggestExtensions: false
   TargetRubyVersion: 3.4
+
+Cask:
+  Enabled: true
 
 Layout/HashAlignment:
   EnforcedColonStyle: table
