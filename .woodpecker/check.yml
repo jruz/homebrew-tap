@@ -1,0 +1,11 @@
+when:
+  - event: push
+    branch: main
+  - event: manual
+  - event: pull_request
+
+steps:
+  - name: CHECK
+    image: bash
+    commands:
+      - nix develop --command just check
