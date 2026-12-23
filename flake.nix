@@ -27,6 +27,8 @@
           packages = with pkgs; [
             deadnix
             fd
+            gh
+            git
             just
             nixfmt
             nushell

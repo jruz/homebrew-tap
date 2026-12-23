@@ -13,7 +13,15 @@ setup:
 check:
     just just::fmt-check
     just nix::check
+    just nushell-lint
     just ruby::check
+
+nushell-lint:
+    nu --commands 'source scripts/cask-publish.nu'
+
+[positional-arguments]
+cask-publish CASK REPO VERSION:
+    nu scripts/cask-publish.nu "$@"
 
 fix:
     just just::fmt-fix

@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew casks for my macOS apps.
+Homebrew casks for my command-line tools and macOS apps.
 
 ## Install
 
@@ -10,18 +10,23 @@ Add the tap:
 brew tap jruz/tap
 ```
 
-Trust and install an app:
+### Command-line tools
+
+Install [agent-sessions](https://github.com/jruz/agent-sessions) on macOS or Linux:
+
+```sh
+brew trust --cask jruz/tap/agent-sessions
+brew install --cask jruz/tap/agent-sessions
+```
+
+### macOS apps
+
+Install [App Launcher](https://github.com/jruz/mac-app-launcher):
 
 ```sh
 brew trust --cask jruz/tap/app-launcher
 brew install --cask jruz/tap/app-launcher
 ```
-
-## Apps
-
-| Cask           | App                                                      |
-| -------------- | -------------------------------------------------------- |
-| `app-launcher` | [App Launcher](https://github.com/jruz/mac-app-launcher) |
 
 ## Update
 
